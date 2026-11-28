@@ -1,0 +1,20 @@
+
+{
+  "product": "ZZZ Creations Soap Box Racing Scales",
+  "channel": "stable",
+  "parent": {
+    "version": "0.0.0",
+    "url": "",
+    "sha256": ""
+  },
+  "child": {
+    "version": "0.0.0",
+    "url": "",
+    "sha256": ""
+  },
+  "touchscreen": {
+    "version": "0.0.0",
+    "url": "",
+    "sha256": ""
+  }
+}
