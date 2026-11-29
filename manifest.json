@@ -6,11 +6,11 @@
   "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.8.3/soap_box_scales_parent_xiao_esp32s3_v4_8_3.ino.bin",
   "sha256": "FBAAB22B637DD9FFFC0BAE13A413CD63E000201E8B547F0D60967F4C7564C199"
 },
-  "child": {
-    "version": "0.0.0",
-    "url": "",
-    "sha256": ""
-  },
+"child": {
+  "version": "3.1.4",
+  "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.1.4/soap_box_scales_children_xiao_esp32c3_v3_1_4.ino.bin",
+  "sha256": "49F1E708D35C0C0AC330FFA63EA4A87F0BD6795E21468B087C0B7EC95D5E9F2A"
+},
   "touchscreen": {
     "version": "0.0.0",
     "url": "",
