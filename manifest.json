@@ -1,11 +1,10 @@
-
 {
   "product": "ZZZ Creations Soap Box Racing Scales",
   "channel": "stable",
   "parent": {
-    "version": "0.0.0",
-    "url": "",
-    "sha256": ""
+    "version": "4.8.2",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.8.2/soap_box_scales_parent_xiao_esp32s3_v4_8_2.ino.bin",
+    "sha256": "4BC698CC88CFE174435A53CE2A541729E7571AF67CB3FE026B5B68D73656722D"
   },
   "child": {
     "version": "0.0.0",
