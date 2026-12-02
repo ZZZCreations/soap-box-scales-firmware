@@ -1,18 +1,20 @@
+
 {
   "product": "ZZZ Creations Soap Box Racing Scales",
   "channel": "stable",
-"parent": {
-  "version": "4.8.7",
-  "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.8.7/soap_box_scales_parent_xiao_esp32s3_v4_8_7.ino.bin",
-  "sha256": "BBF6EE68192079511B60E7AE42B2C0265C0023464DCD585E8F83D4BEFA0DEDC7"
-},
-"child": {
-  "version": "3.1.5",
-  "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.1.5/soap_box_scales_children_xiao_esp32c3_v3_1_5.ino.bin",
-  "sha256": "495F546338B8308A307D562CC35262BA26A473FD9C0B6452A9415F31BD6351BC"
-},
+  "parent": {
+    "version": "4.8.15",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.8.15/soap_box_scales_parent_xiao_esp32s3_v4_8_15.ino.bin",
+    "sha256": "A3A52B4B63D52E6C38E6787E74051C9BB85D51130E71E6171BE1802DDD4AEFC6"
+  },
+  "child": {
+    "version": "3.1.5",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.1.5/soap_box_scales_children_xiao_esp32c3_v3_1_5.ino.bin",
+    "sha256": "495F546338B8308A307D562CC35262BA26A473FD9C0B6452A9415F31BD6351BC"
+  },
   "touchscreen": {
-  "version": "3.3.8",
-  "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.3.8/soap_box_scales_touchscreen_v3_3_8.ino.bin",
-  "sha256": "5F09544D1C9503A8A4614F91D1FED58D579D02F2D94BF8F1FBC5E657E6048399"
+    "version": "3.4.7",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.4.7/soap_box_scales_touchscreen_v3_4_7.ino.bin",
+    "sha256": "351A1A2FC330C81EEC273D83C57BBF1077640FBAC9C849FD5C6C7D1AAF4C0C8A"
+  }
 }
