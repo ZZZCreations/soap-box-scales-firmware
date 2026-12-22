@@ -13,8 +13,8 @@
     "sha256": "585BAF7600B5B9C0261078A487C8DB56BA05E9322DF0405F719B3376755402C2"
   },
   "touchscreen": {
-    "version": "3.5.1",
-    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.5.1/soap_box_scales_touchscreen_v3_5_1.ino.bin",
-    "sha256": "5D2032B0050326F983A8F430AC6D31A4174BF8EC5551526BEBC3D22EDF816E1A"
+    "version": "3.5.2",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.5.2/soap_box_scales_touchscreen_v3_5_2.ino.bin",
+    "sha256": "AD5EB29DA9CE3321DED375DB5F1B7D7E3E6F8F4C73E291D65B8AB3BCA3E448FF"
   }
 }
