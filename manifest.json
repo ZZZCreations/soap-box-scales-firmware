@@ -1,20 +1,48 @@
-
 {
   "product": "ZZZ Creations Soap Box Racing Scales",
   "channel": "stable",
   "parent": {
-    "version": "4.9.1",
-    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.9.1/soap_box_scales_parent_xiao_esp32s3_v4_9_1.ino.bin",
-    "sha256": "CF899CE25B52C702FEFAE7CA5F2C188C7A733B50C7CB4D574E917E43810C586F"
+    "version": "4.10.0",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.10.0/soap_box_scales_parent_xiao_esp32s3_v4_10_0.ino.bin",
+    "sha256": "94588A5C9FB6221EAEDEBC17E8765D272537063D252AD6E78715ABAD995277A5",
+    "phone_app": "2",
+    "notes": [
+      "New: Bluetooth and the Soap Box Scales phone app for Android",
+      "Pair a phone: hold the Main Unit button about 5 seconds, then let go",
+      "Firmware updates can come through the phone or over Wi-Fi",
+      "Runs the scales: weights, balance, zero, calibration, web page and touchscreen",
+      "Pairing, calibration and settings are kept"
+    ]
   },
   "child": {
     "version": "3.2.1",
     "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.2.1/soap_box_scales_children_xiao_esp32c3_v3_2_1.ino.bin",
-    "sha256": "6309ECC3D4C99AA3DCD63921C3BA58EFC15D3A52B8B9F8A363E7DB0BFE7A34C8"
+    "sha256": "6309ECC3D4C99AA3DCD63921C3BA58EFC15D3A52B8B9F8A363E7DB0BFE7A34C8",
+    "notes": [
+      "Firmware for the FR, RL and RR wireless pads",
+      "Sends load readings and battery level to the Main Unit",
+      "Pairing and calibration are kept"
+    ]
   },
   "touchscreen": {
-    "version": "3.5.2",
-    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.5.2/soap_box_scales_touchscreen_v3_5_2.ino.bin",
-    "sha256": "AD5EB29DA9CE3321DED375DB5F1B7D7E3E6F8F4C73E291D65B8AB3BCA3E448FF"
+    "version": "3.5.3",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.5.3/soap_box_scales_touchscreen_v3_5_3.ino.bin",
+    "sha256": "77593EE8375D759B55211F6A3DE7D1611C7E1D0EF886C4E22E2E7787521A8164",
+    "notes": [
+      "Zero keeps the weights on screen and changes them straight to zero",
+      "Screens draw much faster after a touch",
+      "Shows weights and controls the scales over the scale's own Wi-Fi",
+      "The chosen scale and settings are kept"
+    ]
+  },
+  "app": {
+    "version": "1.0.0",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/app-v1.0.0/soap_box_scales_app_v1_0_0.apk",
+    "sha256": "59793040E267CE75EB53CC9FA1047DDBCEE6748C77CB50250142036A587F9452",
+    "notes": [
+      "The scale's own page on your phone, over Bluetooth",
+      "Weights, zero, calibration, settings and firmware updates",
+      "Needs Main Unit firmware 4.10.0 or newer"
+    ]
   }
 }
