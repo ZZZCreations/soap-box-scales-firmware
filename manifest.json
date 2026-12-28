@@ -2,15 +2,15 @@
   "product": "ZZZ Creations Soap Box Racing Scales",
   "channel": "stable",
   "parent": {
-    "version": "4.10.0",
-    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.10.0/soap_box_scales_parent_xiao_esp32s3_v4_10_0.ino.bin",
-    "sha256": "94588A5C9FB6221EAEDEBC17E8765D272537063D252AD6E78715ABAD995277A5",
+    "version": "4.11.0",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.11.0/soap_box_scales_parent_xiao_esp32s3_v4_11_0.ino.bin",
+    "sha256": "068D5F2CA500E19317905D8EC3C337D02DB3413BC3A03B2BE1F302C3D501B1AA",
     "phone_app": "2",
     "notes": [
-      "New: Bluetooth and the Soap Box Scales phone app for Android",
-      "Pair a phone: hold the Main Unit button about 5 seconds, then let go",
-      "Firmware updates can come through the phone or over Wi-Fi",
-      "Runs the scales: weights, balance, zero, calibration, web page and touchscreen",
+      "New: Private Mode for weigh-ins, in Settings",
+      "Shows only the total, and pass or fail for the car type you pick",
+      "New Stock car drawing on the web page and phone app",
+      "Update the touchscreen to 3.6.0 too, or it keeps showing every weight",
       "Pairing, calibration and settings are kept"
     ]
   },
@@ -25,13 +25,13 @@
     ]
   },
   "touchscreen": {
-    "version": "3.5.3",
-    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.5.3/soap_box_scales_touchscreen_v3_5_3.ino.bin",
-    "sha256": "77593EE8375D759B55211F6A3DE7D1611C7E1D0EF886C4E22E2E7787521A8164",
+    "version": "3.6.0",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.6.0/soap_box_scales_touchscreen_v3_6_0.ino.bin",
+    "sha256": "6549535FA02E7355E5159788AECA597CB49BD7921236B02B203A8DC093A2B13A",
     "notes": [
-      "Zero keeps the weights on screen and changes them straight to zero",
-      "Screens draw much faster after a touch",
-      "Shows weights and controls the scales over the scale's own Wi-Fi",
+      "New: Private Mode for weigh-ins, in Settings",
+      "Shows only the total, and pass or fail for the car type you pick",
+      "Private Mode needs Main Unit 4.11.0 or newer",
       "The chosen scale and settings are kept"
     ]
   },
