@@ -2,36 +2,37 @@
   "product": "ZZZ Creations Soap Box Racing Scales",
   "channel": "stable",
   "parent": {
-    "version": "4.10.0",
-    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.10.0/soap_box_scales_parent_xiao_esp32s3_v4_10_0.ino.bin",
-    "sha256": "94588A5C9FB6221EAEDEBC17E8765D272537063D252AD6E78715ABAD995277A5",
+    "version": "4.12.3",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.12.3/soap_box_scales_parent_xiao_esp32s3_v4_12_3.ino.bin",
+    "sha256": "23423093A6196ADFE2B0818604F1AFAB560399B95ABFB4918AC44A22C6A3B571",
     "phone_app": "2",
     "notes": [
-      "New: Bluetooth and the Soap Box Scales phone app for Android",
-      "Pair a phone: hold the Main Unit button about 5 seconds, then let go",
-      "Firmware updates can come through the phone or over Wi-Fi",
-      "Runs the scales: weights, balance, zero, calibration, web page and touchscreen",
+      "Automatic sleep is now 10 minutes unless you chose another time. A pop-up lets you stay awake or sleep now",
+      "Clearer updates: they work without a touchscreen, and problems are explained in plain words",
+      "The total shows which pad is offline or not calibrated instead of a wrong number",
+      "New: share of the total for each wheel, low battery warning, larger text and a new car drawing",
       "Pairing, calibration and settings are kept"
     ]
   },
   "child": {
-    "version": "3.2.1",
-    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.2.1/soap_box_scales_children_xiao_esp32c3_v3_2_1.ino.bin",
-    "sha256": "6309ECC3D4C99AA3DCD63921C3BA58EFC15D3A52B8B9F8A363E7DB0BFE7A34C8",
+    "version": "3.2.2",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.2.2/soap_box_scales_children_xiao_esp32c3_v3_2_2.ino.bin",
+    "sha256": "7DA30B7580FE652CA8CED2D0EB1FFE1BF1D40B2500CC975DD2A7DEDDEE2679ED",
     "notes": [
-      "Firmware for the FR, RL and RR wireless pads",
+      "Fixes a rare fault that could switch a pad off while it was connected",
       "Sends load readings and battery level to the Main Unit",
       "Pairing and calibration are kept"
     ]
   },
   "touchscreen": {
-    "version": "3.5.3",
-    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.5.3/soap_box_scales_touchscreen_v3_5_3.ino.bin",
-    "sha256": "77593EE8375D759B55211F6A3DE7D1611C7E1D0EF886C4E22E2E7787521A8164",
+    "version": "3.7.1",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v3.7.1/soap_box_scales_touchscreen_v3_7_1.ino.bin",
+    "sha256": "D917909A53A8D68E259250CE9BD1E91770F61C0E093588510D6D1737147043CC",
     "notes": [
-      "Zero keeps the weights on screen and changes them straight to zero",
-      "Screens draw much faster after a touch",
-      "Shows weights and controls the scales over the scale's own Wi-Fi",
+      "Asks before zeroing when there is weight on the pads, and names any pad that was not zeroed",
+      "Shows the share of the total for each wheel, and which pad is offline or not calibrated",
+      "A pop-up on every screen counts down the last minute before sleep, with STAY AWAKE and SLEEP NOW",
+      "Guided calibration comes first, and update problems are explained",
       "The chosen scale and settings are kept"
     ]
   },
