@@ -2,14 +2,15 @@
   "product": "ZZZ Creations Soap Box Racing Scales",
   "channel": "stable",
   "parent": {
-    "version": "4.12.3",
-    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.12.3/soap_box_scales_parent_xiao_esp32s3_v4_12_3.ino.bin",
-    "sha256": "23423093A6196ADFE2B0818604F1AFAB560399B95ABFB4918AC44A22C6A3B571",
+    "version": "4.12.4",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.12.4/soap_box_scales_parent_xiao_esp32s3_v4_12_4.ino.bin",
+    "sha256": "5B85EDC823C48EF8216074C13B8716D955FFFD1A9E3089024C3676A6BE74C85B",
     "phone_app": "2",
     "notes": [
+      "Wireless pad updates over Wi-Fi are more dependable: one download, checked first, tried again by itself",
+      "The phone app connects again more easily after a lost connection",
+      "The update progress bar goes away when an update is finished",
       "Automatic sleep is now 10 minutes unless you chose another time. A pop-up lets you stay awake or sleep now",
-      "Clearer updates: they work without a touchscreen, and problems are explained in plain words",
-      "The total shows which pad is offline or not calibrated instead of a wrong number",
       "New: share of the total for each wheel, low battery warning, larger text and a new car drawing",
       "Pairing, calibration and settings are kept"
     ]
@@ -37,12 +38,13 @@
     ]
   },
   "app": {
-    "version": "1.0.0",
-    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/app-v1.0.0/soap_box_scales_app_v1_0_0.apk",
-    "sha256": "59793040E267CE75EB53CC9FA1047DDBCEE6748C77CB50250142036A587F9452",
+    "version": "1.0.1",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/app-v1.0.1/soap_box_scales_app_v1_0_1.apk",
+    "sha256": "DD64906C8D76741A340A67D6F3168D34EA6B1311056E2DB5F87BB70AFE36136E",
     "notes": [
-      "The scale's own page on your phone, over Bluetooth",
-      "Weights, zero, calibration, settings and firmware updates",
+      "Opens faster after a scale update: the newest page comes with the app",
+      "A page download that is cut off carries on where it stopped",
+      "Finds the scale before connecting, so connecting gets stuck less often",
       "Needs Main Unit firmware 4.10.0 or newer"
     ]
   }
