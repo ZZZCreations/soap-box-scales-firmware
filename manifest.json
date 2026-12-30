@@ -2,16 +2,15 @@
   "product": "ZZZ Creations Soap Box Racing Scales",
   "channel": "stable",
   "parent": {
-    "version": "4.12.4",
-    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.12.4/soap_box_scales_parent_xiao_esp32s3_v4_12_4.ino.bin",
-    "sha256": "5B85EDC823C48EF8216074C13B8716D955FFFD1A9E3089024C3676A6BE74C85B",
+    "version": "4.12.5",
+    "url": "https://github.com/ZZZCreations/soap-box-scales-firmware/releases/download/v4.12.5/soap_box_scales_parent_xiao_esp32s3_v4_12_5.ino.bin",
+    "sha256": "81B54003A254DBEA244EEB5C60034E439C2C52E055317925504E68E17161239A",
     "phone_app": "2",
     "notes": [
-      "Wireless pad updates over Wi-Fi are more dependable: one download, checked first, tried again by itself",
+      "Updates over Wi-Fi are more dependable: downloads have more memory, and carry on where they stopped if the connection is cut",
       "The phone app connects again more easily after a lost connection",
-      "The update progress bar goes away when an update is finished",
       "Automatic sleep is now 10 minutes unless you chose another time. A pop-up lets you stay awake or sleep now",
-      "New: share of the total for each wheel, low battery warning, larger text and a new car drawing",
+      "Share of the total for each wheel, low battery warning, larger text and a new car drawing",
       "Pairing, calibration and settings are kept"
     ]
   },
